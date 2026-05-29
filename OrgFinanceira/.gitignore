@@ -1,0 +1,15 @@
+*.class
+bin/
+out/
+build/
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+/.classpath
+/.project
+/*.exe
+/*.dll
